@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-examen}",
+            "name": "Debug swift-examen",
+            "target": "swift-examen",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug swift-examen"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-examen}",
+            "name": "Release swift-examen",
+            "target": "swift-examen",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release swift-examen"
+        }
+    ]
+}
