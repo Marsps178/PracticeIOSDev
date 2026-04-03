@@ -110,8 +110,6 @@ struct LoginView: View {
     }
 }
 
-/// PREVIEW: Muestra una vista previa en Xcode para diseñar sin compilar
-/// Esta función es solo para desarrollo y no aparece en la app final
 #Preview {
     LoginView()
 }

@@ -10,27 +10,26 @@ struct MenuPrincipalView: View {
     ]
 
     var body: some View {
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 20) {
-                    
-                    Text("Mi Biblioteca")
-                        .font(.system(size: 34, weight: .bold))
-                        .padding(.horizontal)
-                    
-                    // Lista de libros
-                    ForEach(libros) { libro in
-                        NavigationLink(destination: DetalleLibroView(libro: libro)) {
-                            TarjetaLibro(libro: libro)
-                        }
-                        .buttonStyle(PlainButtonStyle()) // Quita el color azul de enlace
+        ScrollView {
+            VStack(alignment: .leading, spacing: 20) {
+                
+                Text("Mi Biblioteca")
+                    .font(.system(size: 34, weight: .bold))
+                    .padding(.horizontal)
+                
+                // Lista de libros
+                ForEach(libros) { libro in
+                    NavigationLink(destination: DetalleLibroView(libro: libro)) {
+                        TarjetaLibro(libro: libro)
                     }
+                    .buttonStyle(PlainButtonStyle()) // Quita el color azul de enlace
                 }
-                .padding(.vertical)
             }
-            .background(Color(UIColor.systemGroupedBackground))
-            .navigationBarTitleDisplayMode(.inline)
+            .padding(.vertical)
         }
+        .background(Color(UIColor.systemGroupedBackground))
+        .navigationTitle("Mi Biblioteca")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
